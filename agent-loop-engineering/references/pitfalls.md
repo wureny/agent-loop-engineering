@@ -29,7 +29,7 @@ Each of these happened. Read the relevant part before building or debugging that
 - **A roadmap document** went stale immediately. Issues and milestones replaced it.
 - **Product rules lived in the agent instruction file.** The first pivot then had to rewrite the most sensitive file in the repo, and open proposals were rejected for contradicting rules that were already dead. Rules belong with the direction; see `pivot.md`.
 - **Old documents kept beside new ones** with a note saying which wins. Agents followed the old ones. Delete them.
-- **A home-made tool where a good open-source one existed.** Adopt the existing tool and remove the overlapping home-made parts.
+- **A home-made tool where a good open-source one existed.** We designed our own spec format before adopting OpenSpec, and were about to hand-roll storage and sign-in before choosing a hosted service. Each time the existing option was better on day one and cost nothing to maintain. Look before building, adopt, and remove the overlapping home-made parts.
 
 ## Security while agents read the outside world
 

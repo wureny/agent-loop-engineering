@@ -51,6 +51,8 @@ Each layer has one version. When something changes, the file is rewritten and wh
 
 **A mistake made twice becomes a check.** Add a lint rule or a test with a message that says what to do instead. Do not add a sentence to the instruction file; it will grow until nobody reads it, including the agents.
 
+**Reuse before you build.** A small team's attention is the scarcest thing it has, and every home-made tool is something agents must learn and people must maintain. Before building a piece of the process or the product's plumbing, look for something that already does it well: an open-source project, a hosted service, a feature of the platform you are already on, or a write-up of how someone else solved it. Use it as it is, or adapt it; build your own only for what makes your product different, and say what was missing from the existing options when you do. When you adopt something, remove the home-made parts it replaces instead of keeping both.
+
 **The codebase is the largest prompt.** Agents copy what they find. Remove dead code, unused options and patterns you would not want repeated. Mark deliberate shortcuts with a tag and what the real version needs.
 
 ## Working inside the loop

@@ -2,7 +2,7 @@
 
 Build in this order. Each step makes the next one trustworthy, and a team can stop at any point and still be better off. For an audit, walk the same list and report what is missing, weakest first.
 
-Keep it proportionate. In a prototype the backend can be crude; the loop should not be. Do not add infrastructure, options or abstractions before something needs them.
+At every step, check first whether something that exists already does the job: a spec tool, a hosted database and sign-in, the review action your model provider publishes, your platform's own scheduler. The steps below name the ones we used. Keep it proportionate. In a prototype the backend can be crude; the loop should not be. Do not add infrastructure, options or abstractions before something needs them.
 
 ## 1. Sources of truth
 
